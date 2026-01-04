@@ -6,9 +6,13 @@
 #define DEBUG_H
 
 struct Debug {
-    // add all required Debug fields
 
-    // create Debug constructors
+    int red_edges;
+    int black_edges;
+
+
+    Debug() : red_edges(-1), black_edges(-1) {}
+    Debug(int red, int black) : red_edges(red), black_edges(black) {}
 };
 
 #endif //DEBUG_H

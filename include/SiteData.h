@@ -8,9 +8,21 @@
 #include <vector>
 
 struct SiteData {
-    // add all required SiteData fields
 
-    // create SiteData constructor
+    std::string name;
+    std::string description;
+    std::string url;
+    std::string language;
+    std::vector<std::string> keywords;
+
+
+    SiteData(const std::string& name,
+             const std::string& description,
+             const std::string& url,
+             const std::string& language,
+             const std::vector<std::string>& keywords)
+        : name(name), description(description), url(url),
+          language(language), keywords(keywords) {}
 };
 
 #endif //SITEDATA_H
